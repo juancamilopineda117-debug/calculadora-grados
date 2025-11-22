@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="contenedor">
+        <h1>Calculadora</h1>
+
+        <div class="cajas">
+
+            <!-- Caja Longitud -->
+            <div class="caja">
+                <h2>Longitud</h2>
+
+                <label>Seleccione longitud</label>
+                <select id="tipoLongitud">
+                    <option value="m-cm">m → cm</option>
+                    <option value="cm-m">cm → m</option>
+                    <option value="km-m">km → m</option>
+                    <option value="m-km">m → km</option>
+                </select>
+
+                <label>Digite valor:</label>
+                <input type="number" id="valorLongitud" value="0">
+
+                <h3>Resultado</h3>
+                <p id="resLongitud"></p>
+
+                <button onclick="calcLongitud()">Calcular</button>
+                <button onclick="limpiarLongitud()">Limpiar</button>
+            </div>
+
+            <!-- Caja Temperatura -->
+            <div class="caja">
+                <h2>Temperatura</h2>
+
+                <label>Seleccione temperatura</label>
+                <select id="tipoTemp">
+                    <option value="c-f">°C → °F</option>
+                    <option value="f-c">°F → °C</option>
+                    <option value="c-k">°C → K</option>
+                    <option value="k-c">K → °C</option>
+                </select>
+
+                <label>Digite valor:</label>
+                <input type="number" id="valorTemp" value="0">
+
+                <h3>Resultado</h3>
+                <p id="resTemp"></p>
+
+                <button onclick="calcTemp()">Calcular</button>
+                <button onclick="limpiarTemp()">Limpiar</button>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

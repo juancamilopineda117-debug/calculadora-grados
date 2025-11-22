@@ -1,0 +1,62 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f1f1;
+}
+
+.contenedor {
+    width: 80%;
+    margin: auto;
+    margin-top: 40px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    border: 2px solid #e64b3c;
+}
+
+h1 {
+    text-align: center;
+    background: #e64b3c;
+    padding: 15px;
+    color: white;
+    border-radius: 8px;
+}
+
+.cajas {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.caja {
+    width: 45%;
+    padding: 20px;
+    border: 2px solid #e3dcdc;
+    border-radius: 10px;
+}
+
+h2 {
+    text-align: center;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+input, select {
+    width: 100%;
+    margin-top: 5px;
+    padding: 5px;
+}
+
+button {
+    margin-top: 10px;
+    margin-right: 10px;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+p {
+    font-weight: bold;
+    font-size: 18px;
+}
